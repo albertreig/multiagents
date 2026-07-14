@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "orchestrator",
+  "agent": {
+    "orchestrator": {
+      "description": "Coordinates the full automated multi-agent development workflow",
+      "mode": "primary"
+    }
+  },
+  "command": {
+    "autoflow": {
+      "description": "Run the full automated multi-agent workflow",
+      "agent": "orchestrator",
+      "template": "Run the complete multi-agent workflow for this task:\n\n{{args}}"
+    }
+  }
+}
